@@ -3,7 +3,7 @@ from sys import argv
 
 def parse_argument() -> int:
     """Parse the argument."""
-    if (len(argv) > 2):
+    if (len(argv) != 2):
         raise AssertionError("AssertionError: more than one argument provided")
     try:
         arg = int(argv[1])
