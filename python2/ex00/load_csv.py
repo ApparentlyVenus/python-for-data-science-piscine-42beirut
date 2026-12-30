@@ -1,7 +1,7 @@
 import pandas as pd
 
 
-def load(path: str) -> pd.DataFrame:
+def load(path: str) -> pd.DataFrame | None:
     """Load a csv file into a dataset"""
     try:
         if not isinstance(path, str):
