@@ -23,5 +23,5 @@ class King(Baratheon, Lannister):
         """Get the hair color"""
         return self.__dict__["hairs"]
 
-    eyes = property(set_eyes. get_eyes)
-    hairs = property(set_hairs. get_hairs)
+    eyes = property(get_eyes, set_eyes)
+    hairs = property(get_hairs, set_hairs)

@@ -2,7 +2,7 @@ from S1E9 import Character
 
 
 class Baratheon(Character):
-    """Class representing a Baratheon character"""
+    """Representing the Baratheon family."""
     def __init__(self, first_name: str, is_alive: bool = True):
         """Create a Baratheon character"""
         super().__init__(first_name, is_alive)
@@ -12,7 +12,7 @@ class Baratheon(Character):
 
     def __str__(self) -> str:
         """Return the family traits as a string"""
-        traits = {self.family_name, self.eyes, self.hairs}
+        traits = (self.family_name, self.eyes, self.hairs)
         return f"Vector: {traits}"
 
     def __repr__(self) -> str:
@@ -21,7 +21,7 @@ class Baratheon(Character):
 
 
 class Lannister(Character):
-    """Class representing a Lannister character"""
+    """Representing the Lannister family."""
     def __init__(self, first_name: str, is_alive: bool = True):
         """Create a Lannister character"""
         super().__init__(first_name, is_alive)
@@ -31,7 +31,7 @@ class Lannister(Character):
 
     def __str__(self) -> str:
         """Return the family traits as a string"""
-        traits = {self.family_name, self.eyes, self.hairs}
+        traits = (self.family_name, self.eyes, self.hairs)
         return f"Vector: {traits}"
 
     def __repr__(self) -> str:
